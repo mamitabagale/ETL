@@ -1,0 +1,14 @@
+services:
+  notebooks:
+    build:
+      context: .
+    image: project-notebooks:local
+    ports:
+      - "8888:8888"
+    environment:
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN:-local-dev-token}
+      DATAHUB_GMS: ${DATAHUB_GMS:-http://host.docker.internal:8080}
+    volumes:
+      - .:/workspace
+    init: true
+    restart: unless-stopped

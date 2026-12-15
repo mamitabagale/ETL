@@ -1,0 +1,6 @@
+jupyterlab
+datahub
+great_expectations
+pandas
+sqlalchemy
+acryl-datahub-gx-plugin
